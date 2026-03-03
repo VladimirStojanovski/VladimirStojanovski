@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hey there 👋
 
-<!--
-**VladimirStojanovski/VladimirStojanovski** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm Vladimir, a Software Developer based in Macedonia.
 
-Here are some ideas to get you started:
+I design and build clean, scalable, and efficient solutions to real-world problems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Most of my work is developed privately, but you can explore selected projects in my pinned repositories below.
+
+---
+
+## Main Stack
+Python • Django • React • TypeScript • PostgreSQL • Docker
+
+---
+
+## Contact
+vladimir.stojanovski5@gmail.com
