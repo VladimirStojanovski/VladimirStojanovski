@@ -6,12 +6,10 @@ I design and build clean, scalable, and efficient solutions to real-world proble
 
 Most of my work is developed privately, but you can explore selected projects in my pinned repositories below.
 
----
 
 ## Main Stack
 Python • Django • React • TypeScript • PostgreSQL • Docker
 
----
 
 ## Contact
 vladimir.stojanovski5@gmail.com
